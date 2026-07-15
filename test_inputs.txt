@@ -1,0 +1,54 @@
+=========================================
+TEST CASE 1
+=========================================
+
+Favorite Food : Pizza
+Favorite Color : Blue
+
+Expected Result:
+Program displays all information correctly.
+
+=========================================
+TEST CASE 2
+=========================================
+
+Favorite Food :
+
+Favorite Food : Burger
+
+Favorite Color :
+
+Favorite Color : Green
+
+Expected Result:
+Program asks again until valid input is entered.
+
+=========================================
+TEST CASE 3
+=========================================
+
+Favorite Food : Biryani
+Favorite Color : Purple
+
+Expected Result:
+Program works successfully.
+
+=========================================
+TEST CASE 4
+=========================================
+
+Favorite Food : Chocolate Cake
+Favorite Color : Light Blue
+
+Expected Result:
+Program accepts multiple-word input.
+
+=========================================
+TEST CASE 5
+=========================================
+
+Favorite Food : Pasta
+Favorite Color : Red
+
+Expected Result:
+Program executes without errors.
